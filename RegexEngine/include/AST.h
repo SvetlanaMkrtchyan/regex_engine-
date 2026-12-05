@@ -29,7 +29,6 @@ class ASTNode
         virtual std::string label() const = 0;
         virtual std::vector<const ASTNode*> children() const = 0;
 
-        // Prints this node and all children using a tree layout.
         void print(std::ostream& out) const;
         void print(std::ostream& out, const std::string& prefix, bool isLast) const;
 };
